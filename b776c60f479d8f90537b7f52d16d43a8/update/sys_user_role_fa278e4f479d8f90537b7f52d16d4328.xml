@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>proffesor</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>+WmBKw6FsNrwehknFeiltjxAgYuX2BFtPMbyVQyxNrg=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>bhagvan</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix/>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-10 10:03:06</sys_created_on>
+        <sys_id>fa278e4f479d8f90537b7f52d16d4328</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>bhagvan</sys_name>
+        <sys_package display_value="erenyeager" source="b776c60f479d8f90537b7f52d16d43a8">b776c60f479d8f90537b7f52d16d43a8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="erenyeager">b776c60f479d8f90537b7f52d16d43a8</sys_scope>
+        <sys_update_name>sys_user_role_fa278e4f479d8f90537b7f52d16d4328</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-10 10:03:06</sys_updated_on>
+    </sys_user_role>
+</record_update>
